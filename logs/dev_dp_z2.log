@@ -1,0 +1,1 @@
+dpfedavg {'rounds': 60, 'lr': 0.2} z 2.0 dev acc 0.5185 n_dev_subjects 15 trials 675 time 243s

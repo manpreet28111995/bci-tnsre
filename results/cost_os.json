@@ -1,0 +1,23 @@
+{
+ "client_seconds": 0.00955174014000022,
+ "server_seconds": 0.00012364046500010773,
+ "uploaded_values_per_client_oneshot": 435,
+ "uploaded_values_per_client_eegnet_dpfedavg_expected": 49020,
+ "eegnet_cost_json": {
+  "parameters": 1634,
+  "update_bytes_float32": 6536,
+  "job_seconds_median_central": 149.65314769744873,
+  "job_seconds_n_central": 15,
+  "job_seconds_median_fedavg": 227.15179538726807,
+  "job_seconds_n_fedavg": 15,
+  "job_seconds_median_fedprox": 236.4130356311798,
+  "job_seconds_n_fedprox": 5,
+  "job_seconds_median_dpfedavg": 233.22067832946777,
+  "job_seconds_n_dpfedavg": 15,
+  "job_seconds_median_dpsgd": 332.9085142612457,
+  "job_seconds_n_dpsgd": 5,
+  "detector_ms_per_window": 0.1783730599890987,
+  "detector_enrol_ms": 4.111170249962015,
+  "expected_uploads_per_client": 30.0
+ }
+}

@@ -1,0 +1,14 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Training and test data & $N$ & Non-private & $\varepsilon=8.8$ & $\varepsilon=1$ \\
+\midrule
+PhysioNet $\rightarrow$ Dreyer & 105 & 64.6 [61.5, 67.8] & 64.2 [61.2, 67.3] & 60.2 [58.0, 62.6] \\
+Dreyer $\rightarrow$ PhysioNet & 87 & 65.9 [63.0, 68.9] & 65.4 [62.6, 68.3] & 60.2 [58.3, 62.3] \\
+PhysioNet only, test PhysioNet & 84 & 66.4 [63.5, 69.4] & 66.8 [64.0, 69.5] & 60.1 [58.3, 61.8] \\
+PhysioNet only, test Dreyer & 84 & 64.8 [61.7, 67.9] & 64.3 [61.2, 67.3] & 59.1 [57.0, 61.3] \\
+Dreyer only, test PhysioNet & 70 & 65.9 [63.0, 68.9] & 65.2 [62.4, 68.0] & 58.8 [57.1, 60.6] \\
+Dreyer only, test Dreyer & 70 & 65.5 [62.2, 68.6] & 65.0 [61.9, 68.1] & 59.3 [57.2, 61.6] \\
+Both pooled, test PhysioNet & 154 & 67.4 [64.4, 70.4] & 67.1 [64.2, 70.0] & 64.0 [61.6, 66.4] \\
+Both pooled, test Dreyer & 154 & 65.8 [62.6, 69.0] & 65.6 [62.4, 68.8] & 62.6 [59.8, 65.4] \\
+\bottomrule
+\end{tabular}

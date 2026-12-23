@@ -1,0 +1,4 @@
+median client direction norm 7.380
+clip 3.69 (x0.5 median): eps=inf 0.719 | eps=8.8 0.704 | eps=4.0 0.690 | eps=2.0 0.659 | eps=1.0 0.616 | eps=0.5 0.575
+clip 7.38 (x1.0 median): eps=inf 0.720 | eps=8.8 0.704 | eps=4.0 0.689 | eps=2.0 0.657 | eps=1.0 0.615 | eps=0.5 0.574
+clip 14.76 (x2.0 median): eps=inf 0.717 | eps=8.8 0.688 | eps=4.0 0.655 | eps=2.0 0.612 | eps=1.0 0.571 | eps=0.5 0.544

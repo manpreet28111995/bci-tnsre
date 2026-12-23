@@ -1,0 +1,12 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Covariance} & \multicolumn{2}{c}{Learned spectral} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Attack & AUC & TPR & AUC & TPR \\
+\midrule
+AM injection & 0.999 & 1.000 & 0.947 & 0.857 \\
+Phase randomisation & 1.000 & 1.000 & 0.553 & 0.132 \\
+Replay (held out) & 0.999 & 0.994 & 0.519 & 0.437 \\
+Clean false alarms & \multicolumn{2}{c}{0.100} & \multicolumn{2}{c}{0.107} \\
+\bottomrule
+\end{tabular}

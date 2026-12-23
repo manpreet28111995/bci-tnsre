@@ -1,0 +1,19 @@
+\begin{tabular}{@{}p{1.85in}cc@{}}
+\toprule
+Comparison & Difference (points) & $p_{\mathrm{Holm}}$ \\
+\midrule
+One-shot $\varepsilon=1$ vs. EEGNet DP-FedAvg $\varepsilon=8.8$ & $+7.2$ [$+5.6$, $+8.9$] & $<$0.001 \\
+One-shot vs. EEGNet DP-FedAvg, $\varepsilon=8.8$ & $+17.0$ [$+14.6$, $+19.5$] & $<$0.001 \\
+One-shot vs. iterative logistic, $\varepsilon=1$ & $+0.1$ [$-0.6$, $+0.8$] & 1.000 \\
+One-shot vs. iterative logistic, $\varepsilon=8.8$ & $-0.1$ [$-0.6$, $+0.3$] & 1.000 \\
+One-shot vs. iterative logistic, $\varepsilon=2$ & $+0.1$ [$-0.5$, $+0.6$] & 1.000 \\
+One-shot vs. EEGNet FedAvg, non-private & $+4.0$ [$+1.3$, $+6.5$] & 0.060 \\
+One-shot vs. EEGNet centralised, non-private & $-8.8$ [$-10.8$, $-6.8$] & $<$0.001 \\
+One-shot vs. pooled TS+LR, non-private & $-0.7$ [$-1.9$, $+0.6$] & 0.489 \\
+One-shot $\varepsilon=8.8$ vs. non-private & $-0.6$ [$-1.1$, $-0.1$] & 0.051 \\
+One-shot $\varepsilon=1$ vs. non-private & $-10.5$ [$-11.8$, $-9.1$] & $<$0.001 \\
+One-shot vs. EEGNet DP-FedBS, $\varepsilon=8.8$ & $+20.0$ [$+17.5$, $+22.6$] & $<$0.001 \\
+One-shot $\varepsilon=1$ vs. EEGNet DP-FedBS $\varepsilon=8.8$ & $+10.2$ [$+8.6$, $+11.9$] & $<$0.001 \\
+One-shot vs. EEGNet FedBS, non-private & $-6.3$ [$-8.1$, $-4.5$] & $<$0.001 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,27 @@
+clip_only [0.712 0.686 0.737]
+dp_8.8 [0.705 0.681 0.73 ]
+dp_4 [0.687 0.664 0.71 ]
+dp_2 [0.652 0.633 0.672]
+dp_1 [0.607 0.592 0.622]
+dp_0.5 [0.569 0.559 0.579]
+it_1 [0.606 0.59  0.622]
+eegnet_dpfedavg [0.535 0.525 0.545]
+eegnet_fedavg [0.672 0.657 0.688]
+eegnet_central [0.8   0.778 0.821]
+eegnet_tslr [0.718 0.692 0.745]
+DP one-shot (eps 1) vs DP-FedAvg EEGNet (eps 8.8) 0.072 [0.056 0.089] holm 0.0000
+DP one-shot vs DP-FedAvg EEGNet, both eps 8.8 0.17 [0.146 0.195] holm 0.0000
+DP one-shot vs iterative DP logistic, eps 1 0.001 [-0.006  0.008] holm 1.0000
+DP one-shot vs iterative DP logistic, eps 8.8 -0.001 [-0.006  0.003] holm 1.0000
+DP one-shot vs iterative DP logistic, eps 2 0.001 [-0.005  0.006] holm 1.0000
+one-shot non-private vs FedAvg EEGNet 0.04 [0.013 0.065] holm 0.0599
+one-shot non-private vs centralised EEGNet -0.088 [-0.108 -0.068] holm 0.0000
+one-shot non-private vs pooled TS+LR -0.007 [-0.019  0.006] holm 0.4894
+DP one-shot eps 8.8 vs non-private one-shot -0.006 [-0.011 -0.001] holm 0.0510
+DP one-shot eps 1 vs non-private one-shot -0.105 [-0.118 -0.091] holm 0.0000
+dp_0.5 0.569 holm 0.0000
+dp_1 0.607 holm 0.0000
+dp_2 0.652 holm 0.0000
+dp_4 0.687 holm 0.0000
+dp_8.8 0.705 holm 0.0000
+clip_only 0.712 holm 0.0000

@@ -1,0 +1,21 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & Accuracy (\%) & $\varepsilon$ & AUC$_{\mathrm{pat}}$ & Stroke (\%) \\
+\midrule
+EEGNet, centralised & 80.0 [77.8, 82.1] & $\infty$ & 0.76 & 52.7 \\
+EEGNet, FedAvg & 67.2 [65.7, 68.8] & $\infty$ & 0.73 & 51.5 \\
+EEGNet, FedBS & 77.4 [75.6, 79.3] & $\infty$ & n/a & n/a \\
+EEGNet, DP-FedAvg, $\varepsilon=8.8$ & 53.5 [52.5, 54.5] & 8.8 & 0.69 & 49.8 \\
+EEGNet, DP-FedBS, $\varepsilon=8.8$ & 50.5 [49.6, 51.4] & 8.8 & n/a & n/a \\
+\midrule
+TS+LR (OAS covariance), pooled & 71.8 [69.2, 74.5] & $\infty$ & n/a & n/a \\
+Logistic, same features, pooled & 70.2 [68.0, 72.6] & $\infty$ & 0.62 & n/a \\
+Logistic, FedAvg, non-private & 70.4 [68.0, 72.8] & $\infty$ & n/a & n/a \\
+One-shot, non-private & 71.2 [68.6, 73.7] & $\infty$ & 0.57 & 52.9 \\
+\midrule
+Logistic, DP-FedAvg & 60.6 [59.0, 62.2] & 1 & 0.55 & n/a \\
+One-shot, DP (proposed) & 60.7 [59.2, 62.2] & 1 & 0.55 & 51.3 \\
+Logistic, DP-FedAvg & 70.7 [68.1, 73.1] & 8.8 & 0.57 & n/a \\
+One-shot, DP (proposed) & 70.5 [68.1, 73.0] & 8.8 & 0.57 & 52.9 \\
+\bottomrule
+\end{tabular}

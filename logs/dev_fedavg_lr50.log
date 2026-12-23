@@ -1,0 +1,1 @@
+fedavg {'rounds': 60, 'lr': 0.5} z 0.0 dev acc 0.5526 n_dev_subjects 15 trials 675 time 237s

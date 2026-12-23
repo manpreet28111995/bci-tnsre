@@ -1,0 +1,1 @@
+central {'epochs': 40, 'lr': 0.003} z 0.0 dev acc 0.7926 n_dev_subjects 15 trials 675 time 142s

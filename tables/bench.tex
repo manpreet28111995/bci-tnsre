@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & 001-2014 & 002-2014 & 001-2015 & Mean \\
+ & 4 classes, $N=9$ & 2 classes, $N=14$ & 2 classes, $N=12$ & \\
+\midrule
+EEGNet, centralised & 52.1 $\pm$ 16.0 & 74.1 $\pm$ 14.7 & 67.0 $\pm$ 10.4 & 64.4 \\
+EEGNet, FedAvg & 43.3 $\pm$ 14.2 & 69.2 $\pm$ 15.5 & 67.9 $\pm$ 11.7 & 60.1 \\
+EEGNet, FedBS~\cite{jia2024} & 55.2 $\pm$ 16.8 & 78.0 $\pm$ 11.7 & 68.4 $\pm$ 15.2 & 67.2 \\
+\midrule
+Tangent space + LR, pooled & 49.0 $\pm$ 14.6 & 73.5 $\pm$ 11.8 & 62.1 $\pm$ 6.8 & 61.5 \\
+One-shot, non-private & 48.0 $\pm$ 13.5 & 73.0 $\pm$ 12.0 & 60.7 $\pm$ 9.7 & 60.6 \\
+One-shot, $\varepsilon=8.8$ & 38.8 $\pm$ 8.3 & 71.8 $\pm$ 11.8 & 57.7 $\pm$ 6.4 & 56.1 \\
+One-shot, $\varepsilon=1$ & 28.4 $\pm$ 2.3 & 60.2 $\pm$ 6.4 & 51.9 $\pm$ 1.9 & 46.8 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,1 @@
+('data_cache/physionet_mi_80hz_27ch.npz', [(88, 'sampling rate'), (92, 'sampling rate'), (100, 'sampling rate'), (104, 'trials=42')])

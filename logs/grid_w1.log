@@ -1,0 +1,93 @@
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f0_s0 261s 0.5530864364571042
+main_dpsgd_f0_s0 348s 0.5086419963174396
+detector_f0_s0 9s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f1_s0 243s 0.5604938483900495
+main_dpsgd_f1_s0 502s 0.5024691489007738
+detector_f1_s0 17s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f2_s0 266s 0.5790123641490936
+main_dpsgd_f2_s0 331s 0.5024691505564584
+detector_f2_s0 9s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f3_s0 231s 0.5543210075961219
+main_dpsgd_f3_s0 330s 0.5049382895231247
+detector_f3_s0 8s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f4_s0 241s 0.5814815014600754
+main_dpsgd_f4_s0 333s 0.5000000132454766
+detector_f4_s0 8s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f0_s1 234s 0.516049399971962
+detector_f0_s1 8s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f1_s1 230s 0.49753087759017944
+detector_f1_s1 8s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f2_s1 228s 0.49753087759017944
+detector_f2_s1 9s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f3_s1 233s 0.523456808593538
+detector_f3_s1 8s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f4_s1 226s 0.47160495320955914
+detector_f4_s1 8s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f0_s2 232s 0.5160493966605928
+detector_f0_s2 9s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f1_s2 239s 0.555555573768086
+detector_f1_s2 8s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f2_s2 233s 0.5395061936643388
+detector_f2_s2 8s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f3_s2 230s 0.5308642122480605
+detector_f3_s2 8s None
+src/integrity.py:185: RuntimeWarning: Mean of empty slice
+  return {k: float(np.nanmean(r[:, i])) for i, k in enumerate(keys)}
+main_dpfedavg_f4_s2 234s 0.5444444616635641
+detector_f4_s2 8s None
+tslr_f1 5s 0.7222222222222221
+tslr_f3 5s 0.6987654320987654
+local_only 191s None
+sweep_z1_f0 238s 0.630864217877388
+sweep_z8_f0 232s 0.48765433331330615
+sweep_z0.5_f1 231s 0.5790123641490936
+sweep_z4_f1 228s 0.4753086550368203
+sweep_clip_only_f1 218s 0.5888889100816515
+sweep_z1_f2 230s 0.6592592795689901
+sweep_z8_f2 229s 0.4987654487291972
+sweep_z0.5_f3 233s 0.632098784049352
+sweep_z4_f3 233s 0.4888889061080085
+sweep_clip_only_f3 236s 0.6456790318091711
+sweep_z1_f4 234s 0.6580247100856569
+sweep_z8_f4 237s 0.5185185372829437
+abl_clip0.25_f0 244s 0.5654321180449592
+abl_clip2_f0 245s 0.5012345827288098
+abl_ep1_f0 127s 0.4950617460740937
+abl_clip1_f1 235s 0.498765445417828
+abl_q0.25_f1 129s 0.4987654470735126
+abl_clip0.25_f2 260s 0.5740740928384993
+abl_clip2_f2 244s 0.5111111303170522
+abl_ep1_f2 121s 0.5160494016276466
+abl_clip1_f3 241s 0.49259260793526966
+abl_q0.25_f3 122s 0.47654322120878434
+abl_clip0.25_f4 235s 0.5802469336324267
+abl_clip2_f4 240s 0.5135802659723494
+abl_ep1_f4 131s 0.4987654470735126

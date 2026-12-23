@@ -1,0 +1,8 @@
+{
+ "fold0": {
+  "permuted_label_unseen_mean": 0.47654321955309975
+ },
+ "fold1": {
+  "permuted_label_unseen_mean": 0.495061746901936
+ }
+}
